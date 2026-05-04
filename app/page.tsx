@@ -55,6 +55,60 @@ const products = [
     description:
       'Fast-charging Qi-compatible pad with anti-slip surface and LED charging indicator.',
   },
+  {
+    id: 'p7',
+    image:
+      'https://images.unsplash.com/photo-1496181133206-80ce9b88a853?ixlib=rb-4.1.0&auto=format&fit=crop&q=80&w=1738',
+    title: 'Modern Laptop',
+    price: 949.99,
+    description:
+      'Sleek high-performance laptop with a vivid display, fast processor, and lightweight aluminum design.',
+  },
+  {
+    id: 'p8',
+    image:
+      'https://images.unsplash.com/photo-1594035910387-fea47794261f?ixlib=rb-4.1.0&auto=format&fit=crop&q=80&w=987',
+    title: 'Signature Perfume',
+    price: 64.99,
+    description:
+      'Elegant fragrance with layered floral and woody notes in a refined glass bottle for everyday wear.',
+  },
+  {
+    id: 'p9',
+    image:
+      'https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-4.1.0&auto=format&fit=crop&q=80&w=1470',
+    title: 'Running Shoes',
+    price: 89.99,
+    description:
+      'Breathable lightweight running shoes with cushioned soles and durable traction for daily training.',
+  },
+  {
+    id: 'p10',
+    image:
+      'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.1.0&auto=format&fit=crop&q=80&w=1740',
+    title: 'Studio Microphone',
+    price: 129.99,
+    description:
+      'USB condenser microphone with crisp vocal capture, low-latency monitoring, and desktop stand included.',
+  },
+  {
+    id: 'p11',
+    image:
+      'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?ixlib=rb-4.1.0&auto=format&fit=crop&q=80&w=1740',
+    title: 'Flagship Smartphone',
+    price: 699.99,
+    description:
+      'Premium smartphone with edge-to-edge OLED display, advanced camera system, and fast wireless charging.',
+  },
+  {
+    id: 'p12',
+    image:
+      'https://images.unsplash.com/photo-1523275335684-37898b6baf30?ixlib=rb-4.1.0&auto=format&fit=crop&q=80&w=1799',
+    title: 'Minimalist Wrist Watch',
+    price: 74.99,
+    description:
+      'Elegant everyday wrist watch with a clean dial, stainless steel case, and genuine leather strap.',
+  },
 ]
 
 export default function Home() {
